@@ -1,0 +1,28 @@
+# Virtual Environment
+venv/
+
+
+# Python Cache
+__pycache__/
+*/__pycache__/
+*.pyc
+
+
+# Database
+*.db
+
+
+# AI Evidence
+screenshots/*
+
+
+# YOLO Model
+*.pt
+
+
+# Logs
+logs/*.log
+
+
+# VS Code
+.vscode/
