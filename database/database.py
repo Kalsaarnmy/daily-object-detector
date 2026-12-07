@@ -3,6 +3,34 @@ from datetime import datetime
 import threading
 
 
+DB_PATH = "database/detection_history.db"
+
+CREATE_TABLE_QUERY = """
+CREATE TABLE IF NOT EXISTS detections(
+    id INTEGER PRIMARY KEY AUTOINCREMENT,
+    timestamp TEXT,
+    object_name TEXT,
+    confidence REAL
+)
+"""
+
+
+def init_database(db_path=DB_PATH):
+    """Create the database file and the detections table if they don't exist.
+
+    Safe to call from any page, so the dashboard works on a fresh clone
+    no matter which page is opened first.
+    """
+
+    connection = sqlite3.connect(db_path)
+
+    connection.execute(CREATE_TABLE_QUERY)
+
+    connection.commit()
+
+    connection.close()
+
+
 class DetectionDatabase:
 
 

@@ -1,6 +1,13 @@
-ultralytics
-opencv-python
-streamlit
-pandas
-numpy
-torch
+# Core
+ultralytics>=8.3.0
+torch>=2.2.0
+torchvision>=0.17.0
+opencv-python>=4.9.0
+
+# Dashboard / data
+streamlit>=1.50.0
+pandas>=2.2.0
+numpy>=1.26.0
+
+# Tested with: Python 3.14, ultralytics 8.4.126, torch 2.13.0, opencv-python 5.0.0.93,
+#              streamlit 1.62.0, pandas 3.0.5, numpy 2.5.2

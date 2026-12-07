@@ -21,6 +21,10 @@ import streamlit as st
 import sqlite3
 import pandas as pd
 
+from database.database import init_database
+
+init_database()
+
 
 
 # =====================================

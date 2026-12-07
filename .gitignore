@@ -1,28 +1,30 @@
-# Virtual Environment
+# Virtual environment
 venv/
+.venv/
+env/
 
-
-# Python Cache
+# Python cache
 __pycache__/
-*/__pycache__/
 *.pyc
+.pytest_cache/
 
-
-# Database
+# Local database (auto-created on first run)
 *.db
 
-
-# AI Evidence
+# Evidence screenshots generated at runtime
 screenshots/*
 
-
-# YOLO Model
+# YOLO weights (auto-downloaded by ultralytics on first run)
 *.pt
-
 
 # Logs
 logs/*.log
 
+# Secrets / local config
+.env
 
-# VS Code
+# Editors / OS
 .vscode/
+.idea/
+.DS_Store
+Thumbs.db

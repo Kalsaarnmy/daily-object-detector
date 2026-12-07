@@ -1,7 +1,22 @@
+import sys
+import os
+
+ROOT_DIR = os.path.abspath(
+    os.path.join(
+        os.path.dirname(__file__),
+        ".."
+    )
+)
+sys.path.append(ROOT_DIR)
+
 import streamlit as st
 import sqlite3
 import pandas as pd
 from datetime import datetime
+
+from database.database import init_database
+
+init_database()
 
 
 # =========================
